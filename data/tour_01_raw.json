@@ -23,7 +23,11 @@
       "standings": "ru.wikipedia.org/wiki/Чемпионат_России_по_футболу_2026/2027",
       "esc_format_reference": "rfs.ru/news/224730 (ЭСК формат разбора)",
       "referee_rankings": "rfs.ru/news/224717 (рейтинг судей РПЛ 2025/26)"
-    }
+    },
+    "version_date": "2026-07-29T18:09:19.357676+03:00",
+    "version_id": "4.0.1-2026-07-29",
+    "tour_dates_label": "24-26 июля 2026 г.",
+    "tour_end_date": "2026-07-26"
   },
   "referee_rankings_2025_26": {
     "best_referees": [
@@ -903,5 +907,12 @@
     "parent_agent": "Hermes Agent (MiniMax-M3)",
     "task_context": "Народный VAR — судейский разбор тура РПЛ 2026/27",
     "description": "Сбор данных из открытых источников (ESPN API, ru.wikipedia, championat.com, rfs.ru, Telegram-каналы), структурирование в raw JSON, добавление аналитики по решениям судей с отсылками к Правилам игры IFAB"
+  },
+  "_meta_lite": {
+    "last_updated": "2026-07-29T18:09:19.357676+03:00",
+    "tour": 1,
+    "version": "4.0.1",
+    "version_id": "4.0.1-2026-07-29",
+    "tour_label": "Тур 1 • 24-26 июля 2026 г."
   }
 }
